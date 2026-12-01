@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T03:00:54+00:00",
+  "updated_at": "2026-12-01T06:51:10+00:00",
   "timezone": "Europe/Paris",
   "sources": [
     {
@@ -16,7 +16,7 @@
   "spot": {
     "date": "2026-12-01",
     "resolution_min": 15,
-    "current_eur_mwh": 177.35,
+    "current_eur_mwh": 265.17,
     "avg_eur_mwh": 229.63,
     "min": {
       "eur_mwh": 173.68,
